@@ -1,0 +1,9 @@
+class Solution:
+    def maximumWealth(self, accounts: list[list[int]]) -> int:
+        running_total = []
+        for i in range(0, len(accounts)):
+            total = 0
+            for j in range(0,len(accounts[i])):
+                total += accounts[i][j]
+            running_total.append(total)    
+        return max(running_total)   
