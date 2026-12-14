@@ -1,0 +1,12 @@
+class Solution:
+    def findNumbers(self, nums: list[int]) -> int:
+        final_count = 0
+        for i in range(len(nums)):
+            count = 0
+            while (nums[i] != 0):
+                nums[i] = nums[i]//10
+                count += 1
+            if(count%2 == 0):
+                final_count += 1
+        return final_count    
+        
